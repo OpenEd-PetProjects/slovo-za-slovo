@@ -1,5 +1,5 @@
-# Pet project
+# Слово за слово
 
-Record what you want to build and how you will know it works. Use the project brief in Loom to choose the first small task.
+Викторина для тренировки перевода английских слов. Откройте `index.html` в браузере: сейчас на странице показан первый вопрос, проверка ответов пока не реализована.
 
-Update the `test` recipe in `Justfile` to run your project tests. The initial `just test` fails until you add a test command. GitHub Actions runs the same recipe on pushes and pull requests.
+Проверка разметки: `just test` (нужен Python 3). GitHub Actions запускает ту же команду.
